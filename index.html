@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium Beverage Machine Services | DFW</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#f4f4f4; color:#333; }
+    header { background:#0b3c5d; color:white; padding:20px; text-align:center; }
+    section { padding:30px; max-width:900px; margin:auto; background:white; margin-bottom:20px; }
+    h2 { color:#0b3c5d; }
+    footer { background:#222; color:white; text-align:center; padding:15px; }
+    input, select, textarea { width:100%; padding:10px; margin:8px 0; }
+    button { background:#0b3c5d; color:white; border:none; padding:12px; cursor:pointer; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Premium Beverage Machine Services Logo" style="max-width:300px;">
+  <p>Professional Beverage & Ice Equipment Service – DFW Area</p>
+  <p><strong>Same-Day & Emergency Service Available</strong></p>
+</header>
+
+<section>
+  <h2>Our Services</h2>
+  <ul>
+    <li>Beverage Dispenser Repairs (Cornelius, Coke, Pepsi)</li>
+    <li>Icee / Frozen Beverage Machine Repairs</li>
+    <li>Commercial Ice Maker Service & Repair</li>
+    <li>Preventative Maintenance (PM Programs)</li>
+    <li>New Equipment Installations</li>
+    <li>Emergency & Same-Day Calls</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Request Service</h2>
+  <form action="https://formspree.io/f/mwkgbgqa" method="POST">
+    <input type="text" name="business_name" placeholder="Business Name" required>
+    <input type="text" name="contact_name" placeholder="Contact Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <select name="service_type" required>
+      <option value="">Select Service Needed</option>
+      <option>Repair</option>
+      <option>Preventative Maintenance</option>
+      <option>Installation</option>
+      <option>Emergency / Same-Day</option>
+      <option>Premium Service Signup</option>
+    </select>
+
+    <select name="equipment_type" required>
+      <option value="">Select Equipment Type</option>
+      <option>Beverage Fountain</option>
+      <option>Icee / Frozen Beverage Machine</option>
+      <option>Commercial Ice Maker</option>
+    </select>
+
+    <input type="date" name="preferred_date">
+    <input type="time" name="preferred_time">
+
+    <textarea name="notes" placeholder="Describe the issue or request"></textarea>
+
+    <button type="submit">Submit Service Request</button>
+  </form>
+</section>
+
+<footer>
+  <p>Premium Beverage Machine Services – DFW</p>
+  <p>Email: kdmiller31@gmail.com</p>
+</footer>
+
+</body>
+</html>
